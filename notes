@@ -1,0 +1,28 @@
+BackendPackage
+npm i express 
+npm init -y  
+ npm i nodemon -D  
+ npm i dotenv
+ .env sensitive data information store panna la ex: API Key DATAbase password json token
+ npm i mongoose
+ npm i validator
+ npm i bcryptjs
+ npm i jsonwebtoken
+npm i cookie-parser
+ npm i crypto
+ npm i nodemailer
+mpm i express-fileupload
+npm i audit fix
+npm i cloudinary
+
+ FrontendPackage
+ npm create vite@latest .
+ npm install tailwindcss @tailwindcss/vite
+ npm i react-router-dom
+ npm i react-hot-toast
+ npm i lucide-react
+ npm install @reduxjs/toolkit react-redux
+ npm i axios
+npm i react-hot-toast
+
+/*DB_URL = mongodb://localhost:27017/ecom2*/
